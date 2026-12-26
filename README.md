@@ -2,9 +2,9 @@
 
 Groove Room plays your songs as vinyl records in a small, cozy room.
 
-**[Try the demo](https://jenniferwxg-sketch.github.io/groove-room/)**
+**[Try the demo](https://jens-atelier.github.io/groove-room/)**
 
-[![A turntable in evening light beside a box of record sleeves and a round lamp](groove-room-card.jpg)](https://jenniferwxg-sketch.github.io/groove-room/)
+[![A turntable in evening light beside a box of record sleeves and a round lamp](groove-room-card.jpg)](https://jens-atelier.github.io/groove-room/)
 
 ## What you can do
 
